@@ -1,11 +1,25 @@
-
 #include <stdio.h>
-int main(void) {
-    char a[50] = "Hello, ", b[] = "World!";
-    int i = 0, j = 0;
-    while (a[i] != '\0') i++;
-    while (b[j] != '\0') a[i++] = b[j++];
+
+int main()
+{
+    char a[50] = "Hello ";
+    char b[] = "World!";
+    int i = 0, j;
+
+    while (a[i] != '\0')
+    {
+        i++;
+    }
+
+    for (j = 0; b[j] != '\0'; j++)
+    {
+        a[i] = b[j];
+        i++;
+    }
+
     a[i] = '\0';
-    printf("%s\n", a);
+
+    printf("Joined string = %s", a);
+
     return 0;
 }
