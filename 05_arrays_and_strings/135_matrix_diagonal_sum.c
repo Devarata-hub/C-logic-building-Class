@@ -1,12 +1,28 @@
-
 #include <stdio.h>
-int main(void) {
-    int m[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
-    int main_d = 0, other_d = 0;
-    for (int i = 0; i < 3; i++) {
-        main_d += m[i][i];
-        other_d += m[i][2 - i];
+
+int main()
+{
+    int a[3][3], i, j;
+    int sum1 = 0, sum2 = 0;
+
+    printf("Enter 9 elements:\n");
+
+    for (i = 0; i < 3; i++)
+    {
+        for (j = 0; j < 3; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
     }
-    printf("Main diagonal = %d, Other diagonal = %d\n", main_d, other_d);
+
+    for (i = 0; i < 3; i++)
+    {
+        sum1 = sum1 + a[i][i];
+        sum2 = sum2 + a[i][2-i];
+    }
+
+    printf("Main diagonal sum = %d\n", sum1);
+    printf("Other diagonal sum = %d", sum2);
+
     return 0;
 }
