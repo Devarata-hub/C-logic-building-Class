@@ -1,9 +1,20 @@
-
 #include <stdio.h>
-int main(void) {
-    int n = 456;
-    int a = n < 0 ? -n : n;
-    if (a >= 100 && a <= 999) printf("%d is a three digit number\n", n);
-    else printf("%d is not a three digit number\n", n);
+
+int main()
+{
+    int n;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    if (n >= 100 && n <= 999)
+    {
+        printf("Three digit number");
+    }
+    else
+    {
+        printf("Not a three digit number");
+    }
+
     return 0;
 }
