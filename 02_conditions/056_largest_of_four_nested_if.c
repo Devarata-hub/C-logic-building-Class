@@ -1,14 +1,24 @@
-
 #include <stdio.h>
-int main(void) {
-    int a = 14, b = 92, c = 37, d = 58, max;
-    if (a > b) {
-        if (a > c) max = (a > d) ? a : d;
-        else max = (c > d) ? c : d;
-    } else {
-        if (b > c) max = (b > d) ? b : d;
-        else max = (c > d) ? c : d;
-    }
-    printf("Largest = %d\n", max);
+
+int main()
+{
+    int a, b, c, d, max;
+
+    printf("Enter four numbers: ");
+    scanf("%d %d %d %d", &a, &b, &c, &d);
+
+    max = a;
+
+    if (b > max)
+        max = b;
+
+    if (c > max)
+        max = c;
+
+    if (d > max)
+        max = d;
+
+    printf("Largest = %d", max);
+
     return 0;
 }
