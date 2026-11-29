@@ -1,21 +1,22 @@
-/*
- * Program 179: Macros with parameters
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o macros_demo 179_macros_demo.c -lm
- */
 #include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
-#define SQUARE(x) ((x) * (x))
-#define MAX(a, b) ((a) > (b) ? (a) : (b))
-#define PI 3.14159
+#define SQUARE(x) (x * x)
+#define PI 3.14
 
-int main(void) {
-    printf("SQUARE(7)   = %d\n", SQUARE(7));
-    printf("MAX(12, 30) = %d\n", MAX(12, 30));
-    printf("Circle area (r=2) = %.2f\n", PI * SQUARE(2));
+int main()
+{
+    int A = 7;
+    int B = 12, C = 30;
+    int R = 2;
+
+    printf("Square = %d\n", SQUARE(A));
+
+    if (B > C)
+        printf("Maximum = %d\n", B);
+    else
+        printf("Maximum = %d\n", C);
+
+    printf("Circle Area = %.2f", PI * SQUARE(R));
+
     return 0;
 }

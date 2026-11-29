@@ -1,14 +1,5 @@
-/*
- * Program 176: Dynamic memory with malloc and free
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o dynamic_memory_malloc 176_dynamic_memory_malloc.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int n = 5;
     int *arr = (int *)malloc(n * sizeof(int));

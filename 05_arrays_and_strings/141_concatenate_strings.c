@@ -1,14 +1,5 @@
-/*
- * Program 141: Concatenate two strings manually
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o concatenate_strings 141_concatenate_strings.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     char a[50] = "Hello, ", b[] = "World!";
     int i = 0, j = 0;

@@ -1,14 +1,5 @@
-/*
- * Program 142: Compare two strings manually
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o compare_strings 142_compare_strings.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     char a[] = "apple", b[] = "apply";
     int i = 0;

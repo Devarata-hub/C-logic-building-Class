@@ -1,14 +1,5 @@
-/*
- * Program 093: Star pyramid
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o star_pyramid 093_star_pyramid.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int n = 5;
     for (int i = 1; i <= n; i++) {

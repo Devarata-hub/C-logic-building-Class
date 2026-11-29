@@ -1,14 +1,5 @@
-/*
- * Program 126: Linear search
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o linear_search 126_linear_search.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int arr[] = {9, 4, 7, 1, 8, 3};
     int n = sizeof(arr) / sizeof(arr[0]), key = 8, pos = -1;

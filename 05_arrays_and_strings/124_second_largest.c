@@ -1,14 +1,5 @@
-/*
- * Program 124: Second largest element
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o second_largest 124_second_largest.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int arr[] = {34, 7, 89, 12, 56, 3};
     int n = sizeof(arr) / sizeof(arr[0]);

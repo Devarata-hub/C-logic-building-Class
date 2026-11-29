@@ -1,25 +1,24 @@
-/*
- * Program 175: Union shares memory between members
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o union_demo 175_union_demo.c -lm
- */
 #include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
-union Data {
-    int i;
-    float f;
-    char c;
+union Student
+{
+    int age;
+    float marks;
+    char grade;
 };
 
-int main(void) {
-    union Data d;
-    d.i = 65;
-    printf("As int  : %d\n", d.i);
-    printf("As char : %c\n", d.c);
-    printf("Size of union = %zu bytes\n", sizeof(d));
+int main()
+{
+    union Student S;
+
+    S.age = 18;
+    printf("Age = %d\n", S.age);
+
+    S.marks = 85.5;
+    printf("Marks = %.2f\n", S.marks);
+
+    S.grade = 'A';
+    printf("Grade = %c\n", S.grade);
+
     return 0;
 }

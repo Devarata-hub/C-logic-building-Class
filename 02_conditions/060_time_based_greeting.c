@@ -1,14 +1,5 @@
-/*
- * Program 060: Greeting from the hour of the day
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o time_based_greeting 060_time_based_greeting.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int hour = 14;
     if (hour < 0 || hour > 23) printf("Invalid hour\n");

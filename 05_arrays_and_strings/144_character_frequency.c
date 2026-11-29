@@ -1,14 +1,5 @@
-/*
- * Program 144: Frequency of each character in a string
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o character_frequency 144_character_frequency.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     char s[] = "programming";
     int freq[256] = {0};

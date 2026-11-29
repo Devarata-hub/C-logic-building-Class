@@ -120,7 +120,7 @@ To try different values, edit the sample variables at the top of `main()` in any
 | 81 | [081_decimal_to_octal.c](03_loops_and_numbers/081_decimal_to_octal.c) | Convert decimal to octal |
 | 82 | [082_decimal_to_hexadecimal.c](03_loops_and_numbers/082_decimal_to_hexadecimal.c) | Convert decimal to hexadecimal |
 | 83 | [083_count_set_bits.c](03_loops_and_numbers/083_count_set_bits.c) | Count set bits (1s) in a number |
-| 84 | [084_collatz_sequence.c](03_loops_and_numbers/084_collatz_sequence.c) | Collatz sequence of a number |
+| 84 | [084_collatz_sequence.c](03_loops_and_numbers/084_collatz_sequence.c) | Sum of prime numbers up to a given number |
 | 85 | [085_digital_root.c](03_loops_and_numbers/085_digital_root.c) | Digital root of a number |
 | 86 | [086_sum_of_squares.c](03_loops_and_numbers/086_sum_of_squares.c) | Sum of squares of the first N numbers |
 | 87 | [087_harmonic_series.c](03_loops_and_numbers/087_harmonic_series.c) | Sum of the harmonic series |
@@ -214,14 +214,14 @@ To try different values, edit the sample variables at the top of `main()` in any
 | 160 | [160_reverse_string_recursion.c](06_functions_recursion_sorting/160_reverse_string_recursion.c) | Reverse a string using recursion |
 | 161 | [161_palindrome_recursion.c](06_functions_recursion_sorting/161_palindrome_recursion.c) | Palindrome check using recursion |
 | 162 | [162_decimal_to_binary_recursion.c](06_functions_recursion_sorting/162_decimal_to_binary_recursion.c) | Decimal to binary using recursion |
-| 163 | [163_tower_of_hanoi.c](06_functions_recursion_sorting/163_tower_of_hanoi.c) | Tower of Hanoi |
-| 164 | [164_bubble_sort.c](06_functions_recursion_sorting/164_bubble_sort.c) | Bubble sort |
-| 165 | [165_selection_sort.c](06_functions_recursion_sorting/165_selection_sort.c) | Selection sort |
-| 166 | [166_insertion_sort.c](06_functions_recursion_sorting/166_insertion_sort.c) | Insertion sort |
-| 167 | [167_merge_sort.c](06_functions_recursion_sorting/167_merge_sort.c) | Merge sort |
-| 168 | [168_quick_sort.c](06_functions_recursion_sorting/168_quick_sort.c) | Quick sort |
+| 163 | [163_tower_of_hanoi.c](06_functions_recursion_sorting/163_tower_of_hanoi.c) | Print 5 to 1 using indirect recursion |
+| 164 | [164_bubble_sort.c](06_functions_recursion_sorting/164_bubble_sort.c) | Sort an array in ascending order |
+| 165 | [165_selection_sort.c](06_functions_recursion_sorting/165_selection_sort.c) | Sort an array in descending order |
+| 166 | [166_insertion_sort.c](06_functions_recursion_sorting/166_insertion_sort.c) | Check whether a number is Armstrong |
+| 167 | [167_merge_sort.c](06_functions_recursion_sorting/167_merge_sort.c) | Swap two numbers without a third variable |
+| 168 | [168_quick_sort.c](06_functions_recursion_sorting/168_quick_sort.c) | Find the employee with the highest salary |
 | 169 | [169_swap_using_pointers.c](06_functions_recursion_sorting/169_swap_using_pointers.c) | Swap two numbers using pointers |
-| 170 | [170_pass_array_to_function.c](06_functions_recursion_sorting/170_pass_array_to_function.c) | Pass an array to a function |
+| 170 | [170_pass_array_to_function.c](06_functions_recursion_sorting/170_pass_array_to_function.c) | Check vowels and consonants using switch |
 | 171 | [171_pointer_basics.c](06_functions_recursion_sorting/171_pointer_basics.c) | Pointer basics: address and value |
 | 172 | [172_pointer_array_traversal.c](06_functions_recursion_sorting/172_pointer_array_traversal.c) | Traverse an array using a pointer |
 | 173 | [173_structure_student.c](06_functions_recursion_sorting/173_structure_student.c) | Structure holding student details |

@@ -1,14 +1,5 @@
-/*
- * Program 045: Roots of a quadratic equation
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o quadratic_roots 045_quadratic_roots.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     double a = 1, b = -3, c = 2;
     double d = b * b - 4 * a * c;

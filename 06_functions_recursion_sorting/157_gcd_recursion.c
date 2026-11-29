@@ -1,20 +1,18 @@
-/*
- * Program 157: GCD using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o gcd_recursion 157_gcd_recursion.c -lm
- */
 #include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
-int gcd(int a, int b) {
-    if (b == 0) return a;
-    return gcd(b, a % b);
+int gcd(int A, int B)
+{
+    if(B == 0)
+        return A;
+
+    return gcd(B, A % B);
 }
 
-int main(void) {
-    printf("GCD(84, 36) = %d\n", gcd(84, 36));
+int main()
+{
+    int A = 12, B = 18;
+
+    printf("GCD = %d", gcd(A, B));
+
     return 0;
 }

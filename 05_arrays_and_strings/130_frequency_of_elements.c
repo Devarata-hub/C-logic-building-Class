@@ -1,14 +1,5 @@
-/*
- * Program 130: Frequency of each element
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o frequency_of_elements 130_frequency_of_elements.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int arr[] = {3, 1, 3, 2, 1, 3, 4, 2};
     int n = sizeof(arr) / sizeof(arr[0]);

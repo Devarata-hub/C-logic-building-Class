@@ -1,14 +1,5 @@
-/*
- * Program 044: Calculator using switch
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o simple_calculator 044_simple_calculator.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     double a = 12, b = 4;
     const char ops[] = "+-*/";

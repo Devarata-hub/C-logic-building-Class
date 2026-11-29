@@ -1,14 +1,5 @@
-/*
- * Program 102: Pascal's triangle
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o pascals_triangle 102_pascals_triangle.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int n = 6;
     for (int i = 0; i < n; i++) {

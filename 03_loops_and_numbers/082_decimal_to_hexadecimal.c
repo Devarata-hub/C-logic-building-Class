@@ -1,14 +1,5 @@
-/*
- * Program 082: Convert decimal to hexadecimal
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o decimal_to_hexadecimal 082_decimal_to_hexadecimal.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int n = 255, copy = n, count = 0;
     char hex[32];

@@ -1,14 +1,5 @@
-/*
- * Program 138: Palindrome string check
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o palindrome_string 138_palindrome_string.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     char s[] = "madam";
     int n = strlen(s), is_pal = 1;

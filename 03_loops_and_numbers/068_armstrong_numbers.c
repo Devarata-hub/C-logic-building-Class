@@ -1,14 +1,5 @@
-/*
- * Program 068: Armstrong numbers up to 10000
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o armstrong_numbers 068_armstrong_numbers.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     printf("Armstrong numbers up to 10000:\n");
     for (int n = 1; n <= 10000; n++) {

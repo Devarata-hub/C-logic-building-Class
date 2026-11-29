@@ -1,14 +1,5 @@
-/*
- * Program 064: Count digits in a number
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o count_digits 064_count_digits.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int n = 123456, copy = n, count = 0;
     do {

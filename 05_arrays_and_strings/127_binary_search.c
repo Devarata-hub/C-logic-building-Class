@@ -1,14 +1,5 @@
-/*
- * Program 127: Binary search on a sorted array
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o binary_search 127_binary_search.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include <stdio.h>
 int main(void) {
     int arr[] = {2, 5, 8, 12, 16, 23, 38, 56, 72, 91};
     int n = sizeof(arr) / sizeof(arr[0]), key = 23;

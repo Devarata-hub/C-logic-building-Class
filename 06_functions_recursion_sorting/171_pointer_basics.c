@@ -1,14 +1,5 @@
-/*
- * Program 171: Pointer basics: address and value
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o pointer_basics 171_pointer_basics.c -lm
- */
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <math.h>
 
+#include<include.h>
 int main(void) {
     int x = 42;
     int *p = &x;
