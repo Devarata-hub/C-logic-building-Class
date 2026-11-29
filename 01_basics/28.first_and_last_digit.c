@@ -2,7 +2,8 @@
 
 int main()
 {
-    long long n, last_digit, first_digit;
+    long long n;
+    unsigned long long magnitude, last_digit, first_digit;
 
     printf("Enter a number: ");
     if (scanf("%lld", &n) != 1) {
@@ -10,19 +11,19 @@ int main()
         return 1;
     }
 
-    if (n < 0) {
-        n = -n;
-    }
+    magnitude = n < 0
+                    ? (unsigned long long)(-(n + 1)) + 1
+                    : (unsigned long long)n;
 
-    last_digit = n % 10;
-    first_digit = n;
+    last_digit = magnitude % 10;
+    first_digit = magnitude;
 
     while (first_digit >= 10) {
         first_digit /= 10;
     }
 
-    printf("First digit = %lld\n", first_digit);
-    printf("Last digit = %lld\n", last_digit);
+    printf("First digit = %llu\n", first_digit);
+    printf("Last digit = %llu\n", last_digit);
 
     return 0;
 }
