@@ -1,14 +1,26 @@
-
 #include <stdio.h>
-int main(void) {
-    const char *tests = "aZ7@ ";
-    for (int i = 0; tests[i] != '\0'; i++) {
-        char ch = tests[i];
-        if (isupper(ch)) printf("'%c' -> Uppercase letter\n", ch);
-        else if (islower(ch)) printf("'%c' -> Lowercase letter\n", ch);
-        else if (isdigit(ch)) printf("'%c' -> Digit\n", ch);
-        else if (ch == ' ') printf("' ' -> Space\n");
-        else printf("'%c' -> Special character\n", ch);
-    }
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    if (ch >= 'A' && ch <= 'Z')
+        printf("Uppercase letter");
+
+    else if (ch >= 'a' && ch <= 'z')
+        printf("Lowercase letter");
+
+    else if (ch >= '0' && ch <= '9')
+        printf("Digit");
+
+    else if (ch == ' ')
+        printf("Space");
+
+    else
+        printf("Special character");
+
     return 0;
 }
