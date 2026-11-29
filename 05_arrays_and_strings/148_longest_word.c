@@ -1,19 +1,35 @@
-
 #include <stdio.h>
-int main(void) {
-    char s[] = "programming makes logic building fun";
-    char best[50] = "", cur[50];
-    int len = 0;
-    for (int i = 0;; i++) {
-        if (s[i] != ' ' && s[i] != '\0') {
-            cur[len++] = s[i];
-        } else {
-            cur[len] = '\0';
-            if (len > (int)strlen(best)) strcpy(best, cur);
-            len = 0;
-            if (s[i] == '\0') break;
+#include <string.h>
+
+int main()
+{
+    char s[] = "programming makes logic fun";
+    char word[50] = "";
+    int i, count = 0, max = 0;
+
+    for (i = 0; ; i++)
+    {
+        if (s[i] != ' ' && s[i] != '\0')
+        {
+            count++;
+        }
+        else
+        {
+            if (count > max)
+            {
+                max = count;
+                strncpy(word, s + i - count, count);
+                word[count] = '\0';
+            }
+
+            count = 0;
+
+            if (s[i] == '\0')
+                break;
         }
     }
-    printf("Longest word: %s (%d letters)\n", best, (int)strlen(best));
+
+    printf("Longest word = %s", word);
+
     return 0;
 }
