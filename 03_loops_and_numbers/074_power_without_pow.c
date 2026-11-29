@@ -1,9 +1,15 @@
-
 #include <stdio.h>
-int main(void) {
-    int base = 3, exp = 5;
-    long long result = 1;
-    for (int i = 0; i < exp; i++) result *= base;
-    printf("%d^%d = %lld\n", base, exp, result);
+
+int main()
+{
+    int base = 3, exp = 5, result = 1;
+
+    for (int i = 1; i <= exp; i++)
+    {
+        result = result * base;
+    }
+
+    printf("Answer = %d", result);
+
     return 0;
 }
