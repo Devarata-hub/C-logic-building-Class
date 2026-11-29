@@ -1,12 +1,22 @@
-
 #include <stdio.h>
-int main(void) {
-    char a[] = "apple", b[] = "apply";
+
+int main()
+{
+    char a[] = "apple";
+    char b[] = "apply";
     int i = 0;
-    while (a[i] != '\0' && a[i] == b[i]) i++;
-    int diff = a[i] - b[i];
-    if (diff == 0) printf("Strings are equal\n");
-    else if (diff < 0) printf("\"%s\" comes before \"%s\"\n", a, b);
-    else printf("\"%s\" comes after \"%s\"\n", a, b);
+
+    while (a[i] == b[i] && a[i] != '\0')
+    {
+        i++;
+    }
+
+    if (a[i] == b[i])
+        printf("Strings are equal");
+    else if (a[i] < b[i])
+        printf("Apple comes first");
+    else
+        printf("Apply comes first");
+
     return 0;
 }
